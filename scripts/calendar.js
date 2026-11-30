@@ -29,7 +29,7 @@ function Door(calendar, day) {
 		} else {
 			var adventMessage = this.adventMessage;
 			innerNode.onclick = function() {
-				alert(adventMessage);
+				window.open(adventMessage, '_blank');
 				return false;
 			}
 		}	
