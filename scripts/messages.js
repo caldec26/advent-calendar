@@ -1,6 +1,6 @@
 var messages = [
 	["https://connectionsplus.io/game/F4TFx9#hints", "Tag 1"],
-	["Christmas, children, is not a date. It is a state of mind.", "Mary Ellen Chase"],
+	["Chri", "Mary Ellen Chase"],
 	["Christmas waves a magic wand over this world, and behold, everything is softer and more beautiful.", "Norman Vincent Peale"],
 	["Blessed is the season which engages the whole world in a conspiracy of love.", "Hamilton Wright Mabie"],
 	["A lovely thing about Christmas is that it's compulsory, like a thunderstorm, and we all go through it together.", "Garrison Keillor"],
